@@ -224,7 +224,7 @@ exports.onAdminFormationCreation = onValueCreated({ // to change to admin id on 
       };
 
     //IN-APP NOTIFICATION
-    await sendNotification(token, message, timestamp, uid);      
+    // await sendNotification(token, message, timestamp, uid);      
   } else {
     console.log("Token not valid: ", token)
     // should count the users who are not notified when live but nothing can be done if they don't authorise it.
